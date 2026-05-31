@@ -1,0 +1,6 @@
+{
+  "name": "Satyaplex",
+  "description": "A private cinematic streaming platform for friends and family, featuring a custom interactive video player, automated Gemini metadata fetching, and a secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
